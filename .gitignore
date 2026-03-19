@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+.venv311/
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+frontend/node_modules/
+frontend/dist/
+
+backend/model.pkl
